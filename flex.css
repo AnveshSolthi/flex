@@ -1,0 +1,183 @@
+.main_container{
+  width:100%;
+}
+
+.nav-container{
+  width:100%;
+  display: inline-block;
+  background-color: rgb(247, 246, 246);
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index:+1;
+  
+}
+
+.aaaa{
+  display: inline-block;
+  justify-content: center;
+}
+
+.aaaa p{
+  font-size: 20px;
+  font-style:oblique;
+  letter-spacing: 2px;
+}
+
+.bbbb{
+  display: inline-block;
+  padding-left: 1100px;
+  left: 0px;
+  top: 0px;
+  font: optional;
+  gap: 20px;
+  font-style:oblique;
+}
+
+.bbbb a{
+  display: inline-block;
+  color:black;
+  text-decoration: none;
+  font-size: 20px;
+}
+.bbbb a:hover{
+  color:grey;
+}
+
+.img{
+  width:100px;
+}
+.cccc img{
+  width:100%;
+  position: relative;
+  
+}
+.cccc p{
+  position: absolute;
+  bottom: -45px;
+  padding-left: 22px;;
+  font-size: 33px;
+  color:grey;
+}
+
+.sec-container{
+ width:100%;
+ display: flex;
+}
+
+.dddd{
+  display: flex;
+}
+.dddd img{
+  padding-top: 60px;
+  padding-left: 170px;
+  height: 630px;
+  /* display: inline-block; */
+}
+
+.eeee{
+  width:40%;
+}
+
+.eeee h2, .eeee h5, .eeee p{
+  padding-left: 50px;
+  padding-top: 70px;
+  font-size: 20px;
+} 
+
+.eeee h2{
+  text-align: center;
+  font-size: 30px;
+  color:rgb(60, 58, 58);
+}
+
+.eeee h5{
+  text-align: center;
+  padding-top: 20px;
+  color:rgb(88, 82, 82);
+}
+
+.eeee p{
+  padding-top: 3px;
+}
+
+.eeee p~p{
+  color: gray;
+}
+
+.third-container{
+  width:100%;
+  display: flex;
+}
+
+.ffff h3, .ffff h2, .ffff h5, .ffff p{
+  padding-left: 170px;
+  font-size: 20px;
+  font-style:inherit;
+} 
+
+.gggg img{
+ padding-top:110px;
+ height:630px;
+ padding-left: 120px;
+}
+
+.ffff>p{
+ color:gray;
+}
+
+.ffff h3{
+  padding-top: 120px;
+  font-size: 25px;
+
+}
+
+.ffff h5{
+  font-style: oblique;
+  letter-spacing: 2px;
+}
+
+.hhhh{
+  /* text-align: center; */
+  padding-left: 180px;
+  
+}
+.hhhh>h2{
+  align-self: start;
+  font-size: 28px;
+}
+
+.hhhh p{
+  font-size: 16px;
+}
+.hhhh p~p{
+  color:darkgreen;
+}
+
+.iiii{
+  padding-left: 180px;
+  padding-top: 40px;
+  
+}
+input[type="text"] {
+      padding: 15px 10px; 
+      font-size: 16px;
+      border:none;  
+}   
+
+input[type="Date"] {
+      padding: 15px 10px; 
+      font-size: 16px;
+      border:none;  
+}   
+
+.last{
+  background-color: rgb(242, 240, 240);
+  color: white;
+  padding: 35px;
+  text-align: center;
+}
+.last p{
+  color: black;
+}
